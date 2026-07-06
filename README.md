@@ -1,0 +1,14 @@
+### rikigarcia
+
+Engineer first - 30 years across quality systems, process engineering, manufacturing,
+media/VFX, and newsroom infrastructure — building with AI and shipping real products.
+
+Chief Infrastructure Officer / Motoring Editor at the Daily Tribune (PH).
+Postgraduate Diploma in AI & Machine Learning, Asian Institute of Management.
+Named patent inventor (SunPower solar-cell process). I write the white paper *and* ship the app.
+
+**What I build**
+- 🏁 [RideMeme](https://ridememe.com) — motoring news aggregator, PH-first, auto-curated hourly from 63 publications.
+- 📊 [ApexMotors Revenue Intelligence](https://github.com/rikigarcia/ApexMotors_Revenue_Intelligence) — XGBoost lead scoring with SHAP explainability and fairness checks (Python + Streamlit).
+- 📱 Alsaiah — faith app, live on iOS + Android.
+- 👁️ Local multimodal CV — Gemma + Florence-2 object detection running on-device.
