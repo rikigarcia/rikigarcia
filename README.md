@@ -11,5 +11,5 @@ Named patent inventor (SunPower solar-cell process). I write the white paper *an
 - 🏁 [RideMeme](https://ridememe.com) — motoring news aggregator, PH-first, auto-curated hourly from 63 publications.
 - 📊 [ApexMotors Revenue Intelligence](https://github.com/rikigarcia/ApexMotors_Revenue_Intelligence) — XGBoost lead scoring with SHAP explainability and fairness checks (Python + Streamlit).
 - 📱 Alsaiah — faith app, live on iOS + Android.
-- * 💊 [MedGuard](https://github.com/rikigarcia/clinical-prescription-auditor) — multi-agent clinical prescription auditor, live FDA safety checks + human-in-the-loop physician review (Google ADK 2.0).
+- 💊 [MedGuard](https://github.com/rikigarcia/clinical-prescription-auditor) — multi-agent clinical prescription auditor, live FDA safety checks + human-in-the-loop physician review (Google ADK 2.0).
 - 👁️ Local multimodal CV — Gemma + Florence-2 object detection running on-device.
