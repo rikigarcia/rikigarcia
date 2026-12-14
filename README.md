@@ -19,5 +19,5 @@ Chief Infrastructure Officer / Motoring Editor · AI & ML, Asian Institute of Ma
 - 👁️ Local multimodal CV — Gemma + Florence-2 object detection running on-device.
 
 **Now building**
-- 🔧 A few new things, under wraps for now. Ask me.
+- 🔧 A few new things, under wraps for now. 
 
