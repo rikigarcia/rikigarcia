@@ -1,6 +1,6 @@
 ### rikigarcia
 
-Engineer first: 30 years across quality systems, manufacturing, media/VFX and newsroom infrastructure. Building with AI and shipping real products.
+Engineer first: 30 years across semiconductor, quality systems, manufacturing, media/VFX and newsroom infrastructure. Building with AI and shipping real products.
 
 Chief Infrastructure Officer / Motoring Editor · AI & ML, Asian Institute of Management · Named patent inventor (SunPower)
 
