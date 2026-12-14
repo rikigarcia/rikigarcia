@@ -1,16 +1,23 @@
 ### rikigarcia
 
-Engineer first - 30 years across quality systems, process engineering, manufacturing,
-media/VFX, and newsroom infrastructure — building with AI and shipping real products.
+Engineer first: 30 years across quality systems, manufacturing, media/VFX and newsroom infrastructure. Building with AI and shipping real products.
 
-Chief Infrastructure Officer / Motoring Editor at the Daily Tribune (PH).
-Postgraduate Diploma in AI & Machine Learning, Asian Institute of Management.
-Named patent inventor (SunPower solar-cell process). I write the white paper *and* ship the app.
+Chief Infrastructure Officer / Motoring Editor · AI & ML, Asian Institute of Management · Named patent inventor (SunPower)
 
-**What I build**
-- 🏁 [EV Charging Directory](https://ridenetwork.ph/ev-directory) — Free, searchable map of EV charging and battery-swapping stations across the Philippines.
-- 🏁 [RideMeme](https://ridememe.com) — motoring news aggregator, PH-first, auto-curated hourly from ~70 publications.
-- 📱 Alsaiah (https://aisaiah.org) — faith app, live on iOS + Android.
-- 💊 [MedGuard](https://github.com/rikigarcia/clinical-prescription-auditor) — multi-agent clinical prescription auditor, live FDA safety checks + human-in-the-loop physician review (Google ADK 2.0).
-- 📊 [ApexMotors Revenue Intelligence](https://github.com/rikigarcia/ApexMotors_Revenue_Intelligence) — XGBoost lead scoring with SHAP explainability and fairness checks (Python + Streamlit).
+**Shipped**
+
+- 🏁 [RideMeme](https://ridememe.com): Philippine motoring news, curated every hour from 70+ publications
+
+- 🏁 [EV Charging Directory](https://ridenetwork.ph/ev-directory): every EV charging and battery-swap station in the Philippines, on one map
+
+- 📱 [Alsaiah](https://aisaiah.org): faith app, live on iOS and Android
+
+- 💊 [MedGuard](https://github.com/rikigarcia/clinical-prescription-auditor): AI agents that audit prescriptions, with a physician in the loop
+
+- 📊 [ApexMotors](https://github.com/rikigarcia/ApexMotors_Revenue_Intelligence): lead scoring you can explain and audit for fairness
+
 - 👁️ Local multimodal CV — Gemma + Florence-2 object detection running on-device.
+
+**Now building**
+- 🔧 A few new things, under wraps for now. Ask me.
+
